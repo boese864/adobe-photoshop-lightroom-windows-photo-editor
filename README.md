@@ -1,0 +1,1 @@
+# adobe-photoshop-lightroom-windows-photo-editor
